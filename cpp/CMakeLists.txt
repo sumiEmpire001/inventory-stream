@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.12)
+project(inventory_stream_cpp LANGUAGES CXX)
+add_executable(inventory_core_test tests/test.cpp)
+target_include_directories(inventory_core_test PRIVATE include)
+set_target_properties(inventory_core_test PROPERTIES CXX_STANDARD 11 CXX_STANDARD_REQUIRED YES CXX_EXTENSIONS NO)
+enable_testing()
+add_test(NAME inventory_core_test COMMAND inventory_core_test)
